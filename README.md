@@ -21,7 +21,7 @@ I enjoy building backend systems, designing APIs, and solving problems through s
 **Languages & Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,cpp" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,javascript,nodejs,cpp" />
 </p>
 
 **Databases & Tools**
@@ -42,9 +42,7 @@ A classroom-first Computer-Based Testing (CBT) platform developed for Universita
 - Designed examination workflows with server-authoritative timers, answer autosave, and idempotent submissions.
 - Implemented concurrency control using database transactions, `lockForUpdate()`, and database-level unique constraints.
 - Strengthened exam integrity through single-device session enforcement, role-based access control, and anti-IDOR protection.
-- Built an automated test suite covering concurrency, authentication, security, and examination workflows.
-
-[Live Demo](https://e-ujian-unib.vercel.app)
+- Developed automated tests covering concurrency, authentication, security, and examination workflows.
 
 ### 🍽 [Savelo](https://github.com/RakanAja05/SAVELO)
 **Backend Developer | Laravel · MySQL · Google Places API · Gemini API**
@@ -61,12 +59,20 @@ A classroom-first Computer-Based Testing (CBT) platform developed for Universita
 - Implemented authentication features, including OTP and Google login.
 - Designed standardized API responses and documented endpoints using Swagger/OpenAPI.
 
-### 📊 Dikti Indicator
-**Backend Integration | Next.js · PostgreSQL · FastAPI**
+### 📊 Dikti Indicator & IKU RAG Chatbot
 
-- Contributed to backend integration for an indicator dashboard and RAG-based chatbot.
-- Developed website-to-chatbot integration through backend endpoints.
-- Implemented server-side spreadsheet data retrieval to provide relevant data to the LLM.
+**Backend Developer | Next.js · Prisma · PostgreSQL · Python · FastAPI**
+
+A university performance indicator dashboard integrated with an AI-powered Retrieval-Augmented Generation (RAG) chatbot.
+
+- Contributed to the web application backend, developing API endpoints and database integration using Next.js, Prisma, and PostgreSQL.
+- Worked on the FastAPI-based backend for the IKU RAG chatbot and its integration with the web application.
+- Implemented server-side spreadsheet data retrieval using user-specific data source references stored in PostgreSQL.
+- Worked on backend workflows connecting dashboard data and AI-powered question answering.
+
+**Repositories:**
+- [Dikti Indicator — Web Application](https://github.com/pbsatr25/dikti-indicator)
+- [IKU RAG Chatbot — FastAPI / Python](https://github.com/pbsatr25/iku-rag-chatbot)
 
 ---
 
